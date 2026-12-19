@@ -1,0 +1,35 @@
+{
+  "name": "vibe-douyin-studio",
+  "version": "1.0.0",
+  "description": "AI Lab 前沿解读 · 1080 × 1920 / 30 fps",
+  "scripts": {
+    "new-job": "node scripts/new_job.mjs",
+    "tts": "node scripts/tts.mjs",
+    "render": "node scripts/render_and_qa.mjs render",
+    "qa": "node scripts/render_and_qa.mjs qa",
+    "check": "tsc --noEmit",
+    "test": "node scripts/test.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@ffprobe-installer/ffprobe": "2.1.2",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

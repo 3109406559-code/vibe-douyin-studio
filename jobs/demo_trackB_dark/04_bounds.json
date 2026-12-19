@@ -1,0 +1,13 @@
+{
+  "inputs": [
+    "d74fd867feb52949395e9085fc0f8e26e8a7a38ecb80f34e9f5b28806bd80d2e",
+    "d9843e5610d51fe104c66595fadb59d3c80b47760cc7500a6b8664b34a2b0c00",
+    "53ac3174a1bb0b4eb9aa5b04ed0499e50055050e449df6b0a756c8d517e4b5f2",
+    "fa15cff341c64d9b93b3c7258276c7746e3c8333fb1ec27f8d161c7dea460723"
+  ],
+  "video": "8e406ebe70eb479eb7a8fdb5d90986cbe38338b1cdd0cb1d0086193c8c6bbb5d",
+  "frames": 1032,
+  "audited": 1032,
+  "textRects": 27305,
+  "failures": []
+}

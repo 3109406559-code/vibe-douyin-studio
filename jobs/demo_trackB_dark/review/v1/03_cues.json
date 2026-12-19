@@ -1,0 +1,197 @@
+[
+  {
+    "at": 7,
+    "sound": "sub_boom",
+    "gain": 0.62
+  },
+  {
+    "at": 16,
+    "sound": "click",
+    "gain": 0.55
+  },
+  {
+    "at": 113,
+    "sound": "whoosh",
+    "gain": 0.38
+  },
+  {
+    "at": 121,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 157,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 192,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 228,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 322,
+    "sound": "whoosh",
+    "gain": 0.38
+  },
+  {
+    "at": 330,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 360,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 389,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 453,
+    "sound": "whoosh",
+    "gain": 0.38
+  },
+  {
+    "at": 464,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 473,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 482,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 491,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 500,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 509,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 518,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 527,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 537,
+    "sound": "chime",
+    "gain": 0.66
+  },
+  {
+    "at": 588,
+    "sound": "whoosh",
+    "gain": 0.38
+  },
+  {
+    "at": 596,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 625,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 654,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 715,
+    "sound": "whoosh",
+    "gain": 0.38
+  },
+  {
+    "at": 723,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 753,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 782,
+    "sound": "pop",
+    "gain": 0.39
+  },
+  {
+    "at": 846,
+    "sound": "whoosh",
+    "gain": 0.38
+  },
+  {
+    "at": 857,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 869,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 881,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 893,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 905,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 917,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 929,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 941,
+    "sound": "click",
+    "gain": 0.29
+  },
+  {
+    "at": 933,
+    "sound": "chime",
+    "gain": 0.66
+  }
+]

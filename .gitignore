@@ -1,0 +1,8 @@
+node_modules/
+.work/
+.cache/
+__pycache__/
+*.tmp
+public/jobs/
+*.log
+.venv/

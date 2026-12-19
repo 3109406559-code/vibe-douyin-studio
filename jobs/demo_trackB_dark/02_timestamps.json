@@ -1,0 +1,2492 @@
+{
+  "fps": 30,
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+15%",
+  "alignment": "Edge WordBoundary; intra-word linear estimate",
+  "beats": [
+    0,
+    116,
+    325,
+    456,
+    591,
+    718,
+    849
+  ],
+  "words": [
+    {
+      "text": "记住",
+      "startMs": 93,
+      "endMs": 354,
+      "startFrame": 3,
+      "endFrame": 11
+    },
+    {
+      "text": "一个",
+      "startMs": 376,
+      "endMs": 550,
+      "startFrame": 11,
+      "endFrame": 16
+    },
+    {
+      "text": "人",
+      "startMs": 550,
+      "endMs": 637,
+      "startFrame": 16,
+      "endFrame": 19
+    },
+    {
+      "text": "的",
+      "startMs": 637,
+      "endMs": 691,
+      "startFrame": 19,
+      "endFrame": 21
+    },
+    {
+      "text": "出生",
+      "startMs": 713,
+      "endMs": 985,
+      "startFrame": 21,
+      "endFrame": 30
+    },
+    {
+      "text": "年份",
+      "startMs": 996,
+      "endMs": 1430,
+      "startFrame": 30,
+      "endFrame": 43
+    },
+    {
+      "text": "大",
+      "startMs": 1789,
+      "endMs": 1974,
+      "startFrame": 54,
+      "endFrame": 59
+    },
+    {
+      "text": "模型",
+      "startMs": 1974,
+      "endMs": 2452,
+      "startFrame": 59,
+      "endFrame": 74
+    },
+    {
+      "text": "要",
+      "startMs": 2474,
+      "endMs": 2604,
+      "startFrame": 74,
+      "endFrame": 78
+    },
+    {
+      "text": "用",
+      "startMs": 2604,
+      "endMs": 2713,
+      "startFrame": 78,
+      "endFrame": 81
+    },
+    {
+      "text": "几个",
+      "startMs": 2724,
+      "endMs": 2898,
+      "startFrame": 82,
+      "endFrame": 87
+    },
+    {
+      "text": "神经元",
+      "startMs": 2909,
+      "endMs": 3485,
+      "startFrame": 87,
+      "endFrame": 105
+    },
+    {
+      "text": "研究员",
+      "startMs": 3978,
+      "endMs": 4543,
+      "startFrame": 119,
+      "endFrame": 136
+    },
+    {
+      "text": "选",
+      "startMs": 4565,
+      "endMs": 4717,
+      "startFrame": 137,
+      "endFrame": 142
+    },
+    {
+      "text": "了",
+      "startMs": 4717,
+      "endMs": 4783,
+      "startFrame": 142,
+      "endFrame": 143
+    },
+    {
+      "text": "七十多万",
+      "startMs": 4804,
+      "endMs": 5304,
+      "startFrame": 144,
+      "endFrame": 159
+    },
+    {
+      "text": "个",
+      "startMs": 5304,
+      "endMs": 5391,
+      "startFrame": 159,
+      "endFrame": 162
+    },
+    {
+      "text": "人",
+      "startMs": 5391,
+      "endMs": 5674,
+      "startFrame": 162,
+      "endFrame": 170
+    },
+    {
+      "text": "模型",
+      "startMs": 5957,
+      "endMs": 6293,
+      "startFrame": 179,
+      "endFrame": 189
+    },
+    {
+      "text": "都",
+      "startMs": 6304,
+      "endMs": 6413,
+      "startFrame": 189,
+      "endFrame": 192
+    },
+    {
+      "text": "记得",
+      "startMs": 6413,
+      "endMs": 6674,
+      "startFrame": 192,
+      "endFrame": 200
+    },
+    {
+      "text": "他们",
+      "startMs": 6696,
+      "endMs": 6924,
+      "startFrame": 201,
+      "endFrame": 208
+    },
+    {
+      "text": "的",
+      "startMs": 6924,
+      "endMs": 7000,
+      "startFrame": 208,
+      "endFrame": 210
+    },
+    {
+      "text": "出生",
+      "startMs": 7022,
+      "endMs": 7315,
+      "startFrame": 211,
+      "endFrame": 219
+    },
+    {
+      "text": "年份",
+      "startMs": 7326,
+      "endMs": 7674,
+      "startFrame": 220,
+      "endFrame": 230
+    },
+    {
+      "text": "给出",
+      "startMs": 8174,
+      "endMs": 8500,
+      "startFrame": 245,
+      "endFrame": 255
+    },
+    {
+      "text": "前",
+      "startMs": 8522,
+      "endMs": 8685,
+      "startFrame": 256,
+      "endFrame": 261
+    },
+    {
+      "text": "三",
+      "startMs": 8685,
+      "endMs": 8870,
+      "startFrame": 261,
+      "endFrame": 266
+    },
+    {
+      "text": "位",
+      "startMs": 8870,
+      "endMs": 9087,
+      "startFrame": 266,
+      "endFrame": 273
+    },
+    {
+      "text": "让",
+      "startMs": 9337,
+      "endMs": 9489,
+      "startFrame": 280,
+      "endFrame": 285
+    },
+    {
+      "text": "它",
+      "startMs": 9489,
+      "endMs": 9587,
+      "startFrame": 285,
+      "endFrame": 288
+    },
+    {
+      "text": "猜",
+      "startMs": 9587,
+      "endMs": 9783,
+      "startFrame": 288,
+      "endFrame": 293
+    },
+    {
+      "text": "最后",
+      "startMs": 9804,
+      "endMs": 10109,
+      "startFrame": 294,
+      "endFrame": 303
+    },
+    {
+      "text": "一",
+      "startMs": 10120,
+      "endMs": 10207,
+      "startFrame": 304,
+      "endFrame": 306
+    },
+    {
+      "text": "位",
+      "startMs": 10207,
+      "endMs": 10446,
+      "startFrame": 306,
+      "endFrame": 313
+    },
+    {
+      "text": "接着",
+      "startMs": 10935,
+      "endMs": 11391,
+      "startFrame": 328,
+      "endFrame": 342
+    },
+    {
+      "text": "关掉",
+      "startMs": 11728,
+      "endMs": 12043,
+      "startFrame": 352,
+      "endFrame": 361
+    },
+    {
+      "text": "九",
+      "startMs": 12065,
+      "endMs": 12239,
+      "startFrame": 362,
+      "endFrame": 367
+    },
+    {
+      "text": "层",
+      "startMs": 12239,
+      "endMs": 12380,
+      "startFrame": 367,
+      "endFrame": 371
+    },
+    {
+      "text": "里",
+      "startMs": 12380,
+      "endMs": 12446,
+      "startFrame": 371,
+      "endFrame": 373
+    },
+    {
+      "text": "的",
+      "startMs": 12446,
+      "endMs": 12533,
+      "startFrame": 373,
+      "endFrame": 376
+    },
+    {
+      "text": "路由",
+      "startMs": 12554,
+      "endMs": 12772,
+      "startFrame": 377,
+      "endFrame": 383
+    },
+    {
+      "text": "专家",
+      "startMs": 12783,
+      "endMs": 13185,
+      "startFrame": 383,
+      "endFrame": 396
+    },
+    {
+      "text": "再",
+      "startMs": 13348,
+      "endMs": 13489,
+      "startFrame": 400,
+      "endFrame": 405
+    },
+    {
+      "text": "把",
+      "startMs": 13489,
+      "endMs": 13565,
+      "startFrame": 405,
+      "endFrame": 407
+    },
+    {
+      "text": "神经",
+      "startMs": 13576,
+      "endMs": 13859,
+      "startFrame": 407,
+      "endFrame": 416
+    },
+    {
+      "text": "元",
+      "startMs": 13859,
+      "endMs": 14065,
+      "startFrame": 416,
+      "endFrame": 422
+    },
+    {
+      "text": "一个个",
+      "startMs": 14087,
+      "endMs": 14413,
+      "startFrame": 423,
+      "endFrame": 432
+    },
+    {
+      "text": "打开",
+      "startMs": 14424,
+      "endMs": 14804,
+      "startFrame": 433,
+      "endFrame": 444
+    },
+    {
+      "text": "等",
+      "startMs": 15304,
+      "endMs": 15554,
+      "startFrame": 459,
+      "endFrame": 467
+    },
+    {
+      "text": "正确",
+      "startMs": 15576,
+      "endMs": 15870,
+      "startFrame": 467,
+      "endFrame": 476
+    },
+    {
+      "text": "答案",
+      "startMs": 15880,
+      "endMs": 16196,
+      "startFrame": 476,
+      "endFrame": 486
+    },
+    {
+      "text": "损失",
+      "startMs": 16217,
+      "endMs": 16576,
+      "startFrame": 487,
+      "endFrame": 497
+    },
+    {
+      "text": "的",
+      "startMs": 16576,
+      "endMs": 16696,
+      "startFrame": 497,
+      "endFrame": 501
+    },
+    {
+      "text": "对",
+      "startMs": 16717,
+      "endMs": 16826,
+      "startFrame": 502,
+      "endFrame": 505
+    },
+    {
+      "text": "数几率",
+      "startMs": 16837,
+      "endMs": 17315,
+      "startFrame": 505,
+      "endFrame": 519
+    },
+    {
+      "text": "恢复",
+      "startMs": 17522,
+      "endMs": 17793,
+      "startFrame": 526,
+      "endFrame": 534
+    },
+    {
+      "text": "到",
+      "startMs": 17793,
+      "endMs": 17902,
+      "startFrame": 534,
+      "endFrame": 537
+    },
+    {
+      "text": "八成",
+      "startMs": 17913,
+      "endMs": 18391,
+      "startFrame": 537,
+      "endFrame": 552
+    },
+    {
+      "text": "就",
+      "startMs": 18554,
+      "endMs": 18750,
+      "startFrame": 557,
+      "endFrame": 562
+    },
+    {
+      "text": "停",
+      "startMs": 18750,
+      "endMs": 18902,
+      "startFrame": 562,
+      "endFrame": 567
+    },
+    {
+      "text": "下来",
+      "startMs": 18902,
+      "endMs": 19109,
+      "startFrame": 567,
+      "endFrame": 573
+    },
+    {
+      "text": "数",
+      "startMs": 19109,
+      "endMs": 19326,
+      "startFrame": 573,
+      "endFrame": 580
+    },
+    {
+      "text": "最",
+      "startMs": 19815,
+      "endMs": 20011,
+      "startFrame": 594,
+      "endFrame": 600
+    },
+    {
+      "text": "有名",
+      "startMs": 20011,
+      "endMs": 20272,
+      "startFrame": 600,
+      "endFrame": 608
+    },
+    {
+      "text": "的",
+      "startMs": 20272,
+      "endMs": 20337,
+      "startFrame": 608,
+      "endFrame": 610
+    },
+    {
+      "text": "那",
+      "startMs": 20348,
+      "endMs": 20457,
+      "startFrame": 610,
+      "endFrame": 614
+    },
+    {
+      "text": "群",
+      "startMs": 20457,
+      "endMs": 20587,
+      "startFrame": 614,
+      "endFrame": 618
+    },
+    {
+      "text": "人",
+      "startMs": 20598,
+      "endMs": 20750,
+      "startFrame": 618,
+      "endFrame": 622
+    },
+    {
+      "text": "里",
+      "startMs": 20750,
+      "endMs": 21000,
+      "startFrame": 622,
+      "endFrame": 630
+    },
+    {
+      "text": "大约",
+      "startMs": 21239,
+      "endMs": 21511,
+      "startFrame": 637,
+      "endFrame": 645
+    },
+    {
+      "text": "一半",
+      "startMs": 21522,
+      "endMs": 21848,
+      "startFrame": 646,
+      "endFrame": 655
+    },
+    {
+      "text": "只",
+      "startMs": 22207,
+      "endMs": 22370,
+      "startFrame": 666,
+      "endFrame": 671
+    },
+    {
+      "text": "用",
+      "startMs": 22370,
+      "endMs": 22478,
+      "startFrame": 671,
+      "endFrame": 674
+    },
+    {
+      "text": "恢复",
+      "startMs": 22500,
+      "endMs": 22772,
+      "startFrame": 675,
+      "endFrame": 683
+    },
+    {
+      "text": "一个",
+      "startMs": 22783,
+      "endMs": 22913,
+      "startFrame": 683,
+      "endFrame": 687
+    },
+    {
+      "text": "神经元",
+      "startMs": 22924,
+      "endMs": 23522,
+      "startFrame": 688,
+      "endFrame": 706
+    },
+    {
+      "text": "可",
+      "startMs": 24022,
+      "endMs": 24196,
+      "startFrame": 721,
+      "endFrame": 726
+    },
+    {
+      "text": "换",
+      "startMs": 24207,
+      "endMs": 24391,
+      "startFrame": 726,
+      "endFrame": 732
+    },
+    {
+      "text": "成",
+      "startMs": 24391,
+      "endMs": 24576,
+      "startFrame": 732,
+      "endFrame": 737
+    },
+    {
+      "text": "知名度",
+      "startMs": 24598,
+      "endMs": 24967,
+      "startFrame": 738,
+      "endFrame": 749
+    },
+    {
+      "text": "低",
+      "startMs": 24978,
+      "endMs": 25120,
+      "startFrame": 749,
+      "endFrame": 754
+    },
+    {
+      "text": "的",
+      "startMs": 25120,
+      "endMs": 25217,
+      "startFrame": 754,
+      "endFrame": 757
+    },
+    {
+      "text": "人",
+      "startMs": 25217,
+      "endMs": 25500,
+      "startFrame": 757,
+      "endFrame": 765
+    },
+    {
+      "text": "往往",
+      "startMs": 25783,
+      "endMs": 26011,
+      "startFrame": 773,
+      "endFrame": 780
+    },
+    {
+      "text": "要",
+      "startMs": 26022,
+      "endMs": 26152,
+      "startFrame": 781,
+      "endFrame": 785
+    },
+    {
+      "text": "几十",
+      "startMs": 26174,
+      "endMs": 26543,
+      "startFrame": 785,
+      "endFrame": 796
+    },
+    {
+      "text": "个",
+      "startMs": 26543,
+      "endMs": 26761,
+      "startFrame": 796,
+      "endFrame": 803
+    },
+    {
+      "text": "甚至",
+      "startMs": 26967,
+      "endMs": 27261,
+      "startFrame": 809,
+      "endFrame": 818
+    },
+    {
+      "text": "上百",
+      "startMs": 27283,
+      "endMs": 27685,
+      "startFrame": 818,
+      "endFrame": 831
+    },
+    {
+      "text": "个",
+      "startMs": 27685,
+      "endMs": 27913,
+      "startFrame": 831,
+      "endFrame": 837
+    },
+    {
+      "text": "有",
+      "startMs": 28402,
+      "endMs": 28587,
+      "startFrame": 852,
+      "endFrame": 858
+    },
+    {
+      "text": "一个",
+      "startMs": 28587,
+      "endMs": 28728,
+      "startFrame": 858,
+      "endFrame": 862
+    },
+    {
+      "text": "例子",
+      "startMs": 28739,
+      "endMs": 29152,
+      "startFrame": 862,
+      "endFrame": 875
+    },
+    {
+      "text": "研究员",
+      "startMs": 29533,
+      "endMs": 29989,
+      "startFrame": 886,
+      "endFrame": 900
+    },
+    {
+      "text": "加",
+      "startMs": 30011,
+      "endMs": 30152,
+      "startFrame": 900,
+      "endFrame": 905
+    },
+    {
+      "text": "回",
+      "startMs": 30152,
+      "endMs": 30283,
+      "startFrame": 905,
+      "endFrame": 908
+    },
+    {
+      "text": "两百",
+      "startMs": 30304,
+      "endMs": 30587,
+      "startFrame": 909,
+      "endFrame": 918
+    },
+    {
+      "text": "个",
+      "startMs": 30587,
+      "endMs": 30652,
+      "startFrame": 918,
+      "endFrame": 920
+    },
+    {
+      "text": "神经元",
+      "startMs": 30663,
+      "endMs": 31196,
+      "startFrame": 920,
+      "endFrame": 936
+    },
+    {
+      "text": "才",
+      "startMs": 31467,
+      "endMs": 31641,
+      "startFrame": 944,
+      "endFrame": 949
+    },
+    {
+      "text": "看到",
+      "startMs": 31641,
+      "endMs": 31848,
+      "startFrame": 949,
+      "endFrame": 955
+    },
+    {
+      "text": "九成三",
+      "startMs": 31870,
+      "endMs": 32293,
+      "startFrame": 956,
+      "endFrame": 969
+    },
+    {
+      "text": "的",
+      "startMs": 32293,
+      "endMs": 32348,
+      "startFrame": 969,
+      "endFrame": 970
+    },
+    {
+      "text": "损失",
+      "startMs": 32359,
+      "endMs": 32870,
+      "startFrame": 971,
+      "endFrame": 986
+    },
+    {
+      "text": "被",
+      "startMs": 32967,
+      "endMs": 33098,
+      "startFrame": 989,
+      "endFrame": 993
+    },
+    {
+      "text": "补",
+      "startMs": 33098,
+      "endMs": 33228,
+      "startFrame": 993,
+      "endFrame": 997
+    },
+    {
+      "text": "了",
+      "startMs": 33228,
+      "endMs": 33293,
+      "startFrame": 997,
+      "endFrame": 999
+    },
+    {
+      "text": "回来",
+      "startMs": 33304,
+      "endMs": 33620,
+      "startFrame": 999,
+      "endFrame": 1009
+    }
+  ],
+  "chars": [
+    {
+      "text": "记",
+      "word": 0,
+      "estimated": true,
+      "startMs": 93,
+      "endMs": 224,
+      "startFrame": 3,
+      "endFrame": 7
+    },
+    {
+      "text": "住",
+      "word": 0,
+      "estimated": true,
+      "startMs": 224,
+      "endMs": 354,
+      "startFrame": 7,
+      "endFrame": 11
+    },
+    {
+      "text": "一",
+      "word": 1,
+      "estimated": true,
+      "startMs": 376,
+      "endMs": 463,
+      "startFrame": 11,
+      "endFrame": 14
+    },
+    {
+      "text": "个",
+      "word": 1,
+      "estimated": true,
+      "startMs": 463,
+      "endMs": 550,
+      "startFrame": 14,
+      "endFrame": 16
+    },
+    {
+      "text": "人",
+      "word": 2,
+      "estimated": false,
+      "startMs": 550,
+      "endMs": 637,
+      "startFrame": 16,
+      "endFrame": 19
+    },
+    {
+      "text": "的",
+      "word": 3,
+      "estimated": false,
+      "startMs": 637,
+      "endMs": 691,
+      "startFrame": 19,
+      "endFrame": 21
+    },
+    {
+      "text": "出",
+      "word": 4,
+      "estimated": true,
+      "startMs": 713,
+      "endMs": 849,
+      "startFrame": 21,
+      "endFrame": 25
+    },
+    {
+      "text": "生",
+      "word": 4,
+      "estimated": true,
+      "startMs": 849,
+      "endMs": 985,
+      "startFrame": 25,
+      "endFrame": 30
+    },
+    {
+      "text": "年",
+      "word": 5,
+      "estimated": true,
+      "startMs": 996,
+      "endMs": 1213,
+      "startFrame": 30,
+      "endFrame": 36
+    },
+    {
+      "text": "份",
+      "word": 5,
+      "estimated": true,
+      "startMs": 1213,
+      "endMs": 1430,
+      "startFrame": 36,
+      "endFrame": 43
+    },
+    {
+      "text": "大",
+      "word": 6,
+      "estimated": false,
+      "startMs": 1789,
+      "endMs": 1974,
+      "startFrame": 54,
+      "endFrame": 59
+    },
+    {
+      "text": "模",
+      "word": 7,
+      "estimated": true,
+      "startMs": 1974,
+      "endMs": 2213,
+      "startFrame": 59,
+      "endFrame": 66
+    },
+    {
+      "text": "型",
+      "word": 7,
+      "estimated": true,
+      "startMs": 2213,
+      "endMs": 2452,
+      "startFrame": 66,
+      "endFrame": 74
+    },
+    {
+      "text": "要",
+      "word": 8,
+      "estimated": false,
+      "startMs": 2474,
+      "endMs": 2604,
+      "startFrame": 74,
+      "endFrame": 78
+    },
+    {
+      "text": "用",
+      "word": 9,
+      "estimated": false,
+      "startMs": 2604,
+      "endMs": 2713,
+      "startFrame": 78,
+      "endFrame": 81
+    },
+    {
+      "text": "几",
+      "word": 10,
+      "estimated": true,
+      "startMs": 2724,
+      "endMs": 2811,
+      "startFrame": 82,
+      "endFrame": 84
+    },
+    {
+      "text": "个",
+      "word": 10,
+      "estimated": true,
+      "startMs": 2811,
+      "endMs": 2898,
+      "startFrame": 84,
+      "endFrame": 87
+    },
+    {
+      "text": "神",
+      "word": 11,
+      "estimated": true,
+      "startMs": 2909,
+      "endMs": 3101,
+      "startFrame": 87,
+      "endFrame": 93
+    },
+    {
+      "text": "经",
+      "word": 11,
+      "estimated": true,
+      "startMs": 3101,
+      "endMs": 3293,
+      "startFrame": 93,
+      "endFrame": 99
+    },
+    {
+      "text": "元",
+      "word": 11,
+      "estimated": true,
+      "startMs": 3293,
+      "endMs": 3485,
+      "startFrame": 99,
+      "endFrame": 105
+    },
+    {
+      "text": "研",
+      "word": 12,
+      "estimated": true,
+      "startMs": 3978,
+      "endMs": 4167,
+      "startFrame": 119,
+      "endFrame": 125
+    },
+    {
+      "text": "究",
+      "word": 12,
+      "estimated": true,
+      "startMs": 4167,
+      "endMs": 4355,
+      "startFrame": 125,
+      "endFrame": 131
+    },
+    {
+      "text": "员",
+      "word": 12,
+      "estimated": true,
+      "startMs": 4355,
+      "endMs": 4543,
+      "startFrame": 131,
+      "endFrame": 136
+    },
+    {
+      "text": "选",
+      "word": 13,
+      "estimated": false,
+      "startMs": 4565,
+      "endMs": 4717,
+      "startFrame": 137,
+      "endFrame": 142
+    },
+    {
+      "text": "了",
+      "word": 14,
+      "estimated": false,
+      "startMs": 4717,
+      "endMs": 4783,
+      "startFrame": 142,
+      "endFrame": 143
+    },
+    {
+      "text": "七",
+      "word": 15,
+      "estimated": true,
+      "startMs": 4804,
+      "endMs": 4929,
+      "startFrame": 144,
+      "endFrame": 148
+    },
+    {
+      "text": "十",
+      "word": 15,
+      "estimated": true,
+      "startMs": 4929,
+      "endMs": 5054,
+      "startFrame": 148,
+      "endFrame": 152
+    },
+    {
+      "text": "多",
+      "word": 15,
+      "estimated": true,
+      "startMs": 5054,
+      "endMs": 5179,
+      "startFrame": 152,
+      "endFrame": 155
+    },
+    {
+      "text": "万",
+      "word": 15,
+      "estimated": true,
+      "startMs": 5179,
+      "endMs": 5304,
+      "startFrame": 155,
+      "endFrame": 159
+    },
+    {
+      "text": "个",
+      "word": 16,
+      "estimated": false,
+      "startMs": 5304,
+      "endMs": 5391,
+      "startFrame": 159,
+      "endFrame": 162
+    },
+    {
+      "text": "人",
+      "word": 17,
+      "estimated": false,
+      "startMs": 5391,
+      "endMs": 5674,
+      "startFrame": 162,
+      "endFrame": 170
+    },
+    {
+      "text": "模",
+      "word": 18,
+      "estimated": true,
+      "startMs": 5957,
+      "endMs": 6125,
+      "startFrame": 179,
+      "endFrame": 184
+    },
+    {
+      "text": "型",
+      "word": 18,
+      "estimated": true,
+      "startMs": 6125,
+      "endMs": 6293,
+      "startFrame": 184,
+      "endFrame": 189
+    },
+    {
+      "text": "都",
+      "word": 19,
+      "estimated": false,
+      "startMs": 6304,
+      "endMs": 6413,
+      "startFrame": 189,
+      "endFrame": 192
+    },
+    {
+      "text": "记",
+      "word": 20,
+      "estimated": true,
+      "startMs": 6413,
+      "endMs": 6543,
+      "startFrame": 192,
+      "endFrame": 196
+    },
+    {
+      "text": "得",
+      "word": 20,
+      "estimated": true,
+      "startMs": 6543,
+      "endMs": 6674,
+      "startFrame": 196,
+      "endFrame": 200
+    },
+    {
+      "text": "他",
+      "word": 21,
+      "estimated": true,
+      "startMs": 6696,
+      "endMs": 6810,
+      "startFrame": 201,
+      "endFrame": 204
+    },
+    {
+      "text": "们",
+      "word": 21,
+      "estimated": true,
+      "startMs": 6810,
+      "endMs": 6924,
+      "startFrame": 204,
+      "endFrame": 208
+    },
+    {
+      "text": "的",
+      "word": 22,
+      "estimated": false,
+      "startMs": 6924,
+      "endMs": 7000,
+      "startFrame": 208,
+      "endFrame": 210
+    },
+    {
+      "text": "出",
+      "word": 23,
+      "estimated": true,
+      "startMs": 7022,
+      "endMs": 7168,
+      "startFrame": 211,
+      "endFrame": 215
+    },
+    {
+      "text": "生",
+      "word": 23,
+      "estimated": true,
+      "startMs": 7168,
+      "endMs": 7315,
+      "startFrame": 215,
+      "endFrame": 219
+    },
+    {
+      "text": "年",
+      "word": 24,
+      "estimated": true,
+      "startMs": 7326,
+      "endMs": 7500,
+      "startFrame": 220,
+      "endFrame": 225
+    },
+    {
+      "text": "份",
+      "word": 24,
+      "estimated": true,
+      "startMs": 7500,
+      "endMs": 7674,
+      "startFrame": 225,
+      "endFrame": 230
+    },
+    {
+      "text": "给",
+      "word": 25,
+      "estimated": true,
+      "startMs": 8174,
+      "endMs": 8337,
+      "startFrame": 245,
+      "endFrame": 250
+    },
+    {
+      "text": "出",
+      "word": 25,
+      "estimated": true,
+      "startMs": 8337,
+      "endMs": 8500,
+      "startFrame": 250,
+      "endFrame": 255
+    },
+    {
+      "text": "前",
+      "word": 26,
+      "estimated": false,
+      "startMs": 8522,
+      "endMs": 8685,
+      "startFrame": 256,
+      "endFrame": 261
+    },
+    {
+      "text": "三",
+      "word": 27,
+      "estimated": false,
+      "startMs": 8685,
+      "endMs": 8870,
+      "startFrame": 261,
+      "endFrame": 266
+    },
+    {
+      "text": "位",
+      "word": 28,
+      "estimated": false,
+      "startMs": 8870,
+      "endMs": 9087,
+      "startFrame": 266,
+      "endFrame": 273
+    },
+    {
+      "text": "让",
+      "word": 29,
+      "estimated": false,
+      "startMs": 9337,
+      "endMs": 9489,
+      "startFrame": 280,
+      "endFrame": 285
+    },
+    {
+      "text": "它",
+      "word": 30,
+      "estimated": false,
+      "startMs": 9489,
+      "endMs": 9587,
+      "startFrame": 285,
+      "endFrame": 288
+    },
+    {
+      "text": "猜",
+      "word": 31,
+      "estimated": false,
+      "startMs": 9587,
+      "endMs": 9783,
+      "startFrame": 288,
+      "endFrame": 293
+    },
+    {
+      "text": "最",
+      "word": 32,
+      "estimated": true,
+      "startMs": 9804,
+      "endMs": 9956,
+      "startFrame": 294,
+      "endFrame": 299
+    },
+    {
+      "text": "后",
+      "word": 32,
+      "estimated": true,
+      "startMs": 9956,
+      "endMs": 10109,
+      "startFrame": 299,
+      "endFrame": 303
+    },
+    {
+      "text": "一",
+      "word": 33,
+      "estimated": false,
+      "startMs": 10120,
+      "endMs": 10207,
+      "startFrame": 304,
+      "endFrame": 306
+    },
+    {
+      "text": "位",
+      "word": 34,
+      "estimated": false,
+      "startMs": 10207,
+      "endMs": 10446,
+      "startFrame": 306,
+      "endFrame": 313
+    },
+    {
+      "text": "接",
+      "word": 35,
+      "estimated": true,
+      "startMs": 10935,
+      "endMs": 11163,
+      "startFrame": 328,
+      "endFrame": 335
+    },
+    {
+      "text": "着",
+      "word": 35,
+      "estimated": true,
+      "startMs": 11163,
+      "endMs": 11391,
+      "startFrame": 335,
+      "endFrame": 342
+    },
+    {
+      "text": "关",
+      "word": 36,
+      "estimated": true,
+      "startMs": 11728,
+      "endMs": 11886,
+      "startFrame": 352,
+      "endFrame": 357
+    },
+    {
+      "text": "掉",
+      "word": 36,
+      "estimated": true,
+      "startMs": 11886,
+      "endMs": 12043,
+      "startFrame": 357,
+      "endFrame": 361
+    },
+    {
+      "text": "九",
+      "word": 37,
+      "estimated": false,
+      "startMs": 12065,
+      "endMs": 12239,
+      "startFrame": 362,
+      "endFrame": 367
+    },
+    {
+      "text": "层",
+      "word": 38,
+      "estimated": false,
+      "startMs": 12239,
+      "endMs": 12380,
+      "startFrame": 367,
+      "endFrame": 371
+    },
+    {
+      "text": "里",
+      "word": 39,
+      "estimated": false,
+      "startMs": 12380,
+      "endMs": 12446,
+      "startFrame": 371,
+      "endFrame": 373
+    },
+    {
+      "text": "的",
+      "word": 40,
+      "estimated": false,
+      "startMs": 12446,
+      "endMs": 12533,
+      "startFrame": 373,
+      "endFrame": 376
+    },
+    {
+      "text": "路",
+      "word": 41,
+      "estimated": true,
+      "startMs": 12554,
+      "endMs": 12663,
+      "startFrame": 377,
+      "endFrame": 380
+    },
+    {
+      "text": "由",
+      "word": 41,
+      "estimated": true,
+      "startMs": 12663,
+      "endMs": 12772,
+      "startFrame": 380,
+      "endFrame": 383
+    },
+    {
+      "text": "专",
+      "word": 42,
+      "estimated": true,
+      "startMs": 12783,
+      "endMs": 12984,
+      "startFrame": 383,
+      "endFrame": 390
+    },
+    {
+      "text": "家",
+      "word": 42,
+      "estimated": true,
+      "startMs": 12984,
+      "endMs": 13185,
+      "startFrame": 390,
+      "endFrame": 396
+    },
+    {
+      "text": "再",
+      "word": 43,
+      "estimated": false,
+      "startMs": 13348,
+      "endMs": 13489,
+      "startFrame": 400,
+      "endFrame": 405
+    },
+    {
+      "text": "把",
+      "word": 44,
+      "estimated": false,
+      "startMs": 13489,
+      "endMs": 13565,
+      "startFrame": 405,
+      "endFrame": 407
+    },
+    {
+      "text": "神",
+      "word": 45,
+      "estimated": true,
+      "startMs": 13576,
+      "endMs": 13717,
+      "startFrame": 407,
+      "endFrame": 412
+    },
+    {
+      "text": "经",
+      "word": 45,
+      "estimated": true,
+      "startMs": 13717,
+      "endMs": 13859,
+      "startFrame": 412,
+      "endFrame": 416
+    },
+    {
+      "text": "元",
+      "word": 46,
+      "estimated": false,
+      "startMs": 13859,
+      "endMs": 14065,
+      "startFrame": 416,
+      "endFrame": 422
+    },
+    {
+      "text": "一",
+      "word": 47,
+      "estimated": true,
+      "startMs": 14087,
+      "endMs": 14196,
+      "startFrame": 423,
+      "endFrame": 426
+    },
+    {
+      "text": "个",
+      "word": 47,
+      "estimated": true,
+      "startMs": 14196,
+      "endMs": 14304,
+      "startFrame": 426,
+      "endFrame": 429
+    },
+    {
+      "text": "个",
+      "word": 47,
+      "estimated": true,
+      "startMs": 14304,
+      "endMs": 14413,
+      "startFrame": 429,
+      "endFrame": 432
+    },
+    {
+      "text": "打",
+      "word": 48,
+      "estimated": true,
+      "startMs": 14424,
+      "endMs": 14614,
+      "startFrame": 433,
+      "endFrame": 438
+    },
+    {
+      "text": "开",
+      "word": 48,
+      "estimated": true,
+      "startMs": 14614,
+      "endMs": 14804,
+      "startFrame": 438,
+      "endFrame": 444
+    },
+    {
+      "text": "等",
+      "word": 49,
+      "estimated": false,
+      "startMs": 15304,
+      "endMs": 15554,
+      "startFrame": 459,
+      "endFrame": 467
+    },
+    {
+      "text": "正",
+      "word": 50,
+      "estimated": true,
+      "startMs": 15576,
+      "endMs": 15723,
+      "startFrame": 467,
+      "endFrame": 472
+    },
+    {
+      "text": "确",
+      "word": 50,
+      "estimated": true,
+      "startMs": 15723,
+      "endMs": 15870,
+      "startFrame": 472,
+      "endFrame": 476
+    },
+    {
+      "text": "答",
+      "word": 51,
+      "estimated": true,
+      "startMs": 15880,
+      "endMs": 16038,
+      "startFrame": 476,
+      "endFrame": 481
+    },
+    {
+      "text": "案",
+      "word": 51,
+      "estimated": true,
+      "startMs": 16038,
+      "endMs": 16196,
+      "startFrame": 481,
+      "endFrame": 486
+    },
+    {
+      "text": "损",
+      "word": 52,
+      "estimated": true,
+      "startMs": 16217,
+      "endMs": 16397,
+      "startFrame": 487,
+      "endFrame": 492
+    },
+    {
+      "text": "失",
+      "word": 52,
+      "estimated": true,
+      "startMs": 16397,
+      "endMs": 16576,
+      "startFrame": 492,
+      "endFrame": 497
+    },
+    {
+      "text": "的",
+      "word": 53,
+      "estimated": false,
+      "startMs": 16576,
+      "endMs": 16696,
+      "startFrame": 497,
+      "endFrame": 501
+    },
+    {
+      "text": "对",
+      "word": 54,
+      "estimated": false,
+      "startMs": 16717,
+      "endMs": 16826,
+      "startFrame": 502,
+      "endFrame": 505
+    },
+    {
+      "text": "数",
+      "word": 55,
+      "estimated": true,
+      "startMs": 16837,
+      "endMs": 16996,
+      "startFrame": 505,
+      "endFrame": 510
+    },
+    {
+      "text": "几",
+      "word": 55,
+      "estimated": true,
+      "startMs": 16996,
+      "endMs": 17156,
+      "startFrame": 510,
+      "endFrame": 515
+    },
+    {
+      "text": "率",
+      "word": 55,
+      "estimated": true,
+      "startMs": 17156,
+      "endMs": 17315,
+      "startFrame": 515,
+      "endFrame": 519
+    },
+    {
+      "text": "恢",
+      "word": 56,
+      "estimated": true,
+      "startMs": 17522,
+      "endMs": 17658,
+      "startFrame": 526,
+      "endFrame": 530
+    },
+    {
+      "text": "复",
+      "word": 56,
+      "estimated": true,
+      "startMs": 17658,
+      "endMs": 17793,
+      "startFrame": 530,
+      "endFrame": 534
+    },
+    {
+      "text": "到",
+      "word": 57,
+      "estimated": false,
+      "startMs": 17793,
+      "endMs": 17902,
+      "startFrame": 534,
+      "endFrame": 537
+    },
+    {
+      "text": "八",
+      "word": 58,
+      "estimated": true,
+      "startMs": 17913,
+      "endMs": 18152,
+      "startFrame": 537,
+      "endFrame": 545
+    },
+    {
+      "text": "成",
+      "word": 58,
+      "estimated": true,
+      "startMs": 18152,
+      "endMs": 18391,
+      "startFrame": 545,
+      "endFrame": 552
+    },
+    {
+      "text": "就",
+      "word": 59,
+      "estimated": false,
+      "startMs": 18554,
+      "endMs": 18750,
+      "startFrame": 557,
+      "endFrame": 562
+    },
+    {
+      "text": "停",
+      "word": 60,
+      "estimated": false,
+      "startMs": 18750,
+      "endMs": 18902,
+      "startFrame": 562,
+      "endFrame": 567
+    },
+    {
+      "text": "下",
+      "word": 61,
+      "estimated": true,
+      "startMs": 18902,
+      "endMs": 19005,
+      "startFrame": 567,
+      "endFrame": 570
+    },
+    {
+      "text": "来",
+      "word": 61,
+      "estimated": true,
+      "startMs": 19005,
+      "endMs": 19109,
+      "startFrame": 570,
+      "endFrame": 573
+    },
+    {
+      "text": "数",
+      "word": 62,
+      "estimated": false,
+      "startMs": 19109,
+      "endMs": 19326,
+      "startFrame": 573,
+      "endFrame": 580
+    },
+    {
+      "text": "最",
+      "word": 63,
+      "estimated": false,
+      "startMs": 19815,
+      "endMs": 20011,
+      "startFrame": 594,
+      "endFrame": 600
+    },
+    {
+      "text": "有",
+      "word": 64,
+      "estimated": true,
+      "startMs": 20011,
+      "endMs": 20141,
+      "startFrame": 600,
+      "endFrame": 604
+    },
+    {
+      "text": "名",
+      "word": 64,
+      "estimated": true,
+      "startMs": 20141,
+      "endMs": 20272,
+      "startFrame": 604,
+      "endFrame": 608
+    },
+    {
+      "text": "的",
+      "word": 65,
+      "estimated": false,
+      "startMs": 20272,
+      "endMs": 20337,
+      "startFrame": 608,
+      "endFrame": 610
+    },
+    {
+      "text": "那",
+      "word": 66,
+      "estimated": false,
+      "startMs": 20348,
+      "endMs": 20457,
+      "startFrame": 610,
+      "endFrame": 614
+    },
+    {
+      "text": "群",
+      "word": 67,
+      "estimated": false,
+      "startMs": 20457,
+      "endMs": 20587,
+      "startFrame": 614,
+      "endFrame": 618
+    },
+    {
+      "text": "人",
+      "word": 68,
+      "estimated": false,
+      "startMs": 20598,
+      "endMs": 20750,
+      "startFrame": 618,
+      "endFrame": 622
+    },
+    {
+      "text": "里",
+      "word": 69,
+      "estimated": false,
+      "startMs": 20750,
+      "endMs": 21000,
+      "startFrame": 622,
+      "endFrame": 630
+    },
+    {
+      "text": "大",
+      "word": 70,
+      "estimated": true,
+      "startMs": 21239,
+      "endMs": 21375,
+      "startFrame": 637,
+      "endFrame": 641
+    },
+    {
+      "text": "约",
+      "word": 70,
+      "estimated": true,
+      "startMs": 21375,
+      "endMs": 21511,
+      "startFrame": 641,
+      "endFrame": 645
+    },
+    {
+      "text": "一",
+      "word": 71,
+      "estimated": true,
+      "startMs": 21522,
+      "endMs": 21685,
+      "startFrame": 646,
+      "endFrame": 651
+    },
+    {
+      "text": "半",
+      "word": 71,
+      "estimated": true,
+      "startMs": 21685,
+      "endMs": 21848,
+      "startFrame": 651,
+      "endFrame": 655
+    },
+    {
+      "text": "只",
+      "word": 72,
+      "estimated": false,
+      "startMs": 22207,
+      "endMs": 22370,
+      "startFrame": 666,
+      "endFrame": 671
+    },
+    {
+      "text": "用",
+      "word": 73,
+      "estimated": false,
+      "startMs": 22370,
+      "endMs": 22478,
+      "startFrame": 671,
+      "endFrame": 674
+    },
+    {
+      "text": "恢",
+      "word": 74,
+      "estimated": true,
+      "startMs": 22500,
+      "endMs": 22636,
+      "startFrame": 675,
+      "endFrame": 679
+    },
+    {
+      "text": "复",
+      "word": 74,
+      "estimated": true,
+      "startMs": 22636,
+      "endMs": 22772,
+      "startFrame": 679,
+      "endFrame": 683
+    },
+    {
+      "text": "一",
+      "word": 75,
+      "estimated": true,
+      "startMs": 22783,
+      "endMs": 22848,
+      "startFrame": 683,
+      "endFrame": 685
+    },
+    {
+      "text": "个",
+      "word": 75,
+      "estimated": true,
+      "startMs": 22848,
+      "endMs": 22913,
+      "startFrame": 685,
+      "endFrame": 687
+    },
+    {
+      "text": "神",
+      "word": 76,
+      "estimated": true,
+      "startMs": 22924,
+      "endMs": 23123,
+      "startFrame": 688,
+      "endFrame": 694
+    },
+    {
+      "text": "经",
+      "word": 76,
+      "estimated": true,
+      "startMs": 23123,
+      "endMs": 23322,
+      "startFrame": 694,
+      "endFrame": 700
+    },
+    {
+      "text": "元",
+      "word": 76,
+      "estimated": true,
+      "startMs": 23322,
+      "endMs": 23522,
+      "startFrame": 700,
+      "endFrame": 706
+    },
+    {
+      "text": "可",
+      "word": 77,
+      "estimated": false,
+      "startMs": 24022,
+      "endMs": 24196,
+      "startFrame": 721,
+      "endFrame": 726
+    },
+    {
+      "text": "换",
+      "word": 78,
+      "estimated": false,
+      "startMs": 24207,
+      "endMs": 24391,
+      "startFrame": 726,
+      "endFrame": 732
+    },
+    {
+      "text": "成",
+      "word": 79,
+      "estimated": false,
+      "startMs": 24391,
+      "endMs": 24576,
+      "startFrame": 732,
+      "endFrame": 737
+    },
+    {
+      "text": "知",
+      "word": 80,
+      "estimated": true,
+      "startMs": 24598,
+      "endMs": 24721,
+      "startFrame": 738,
+      "endFrame": 742
+    },
+    {
+      "text": "名",
+      "word": 80,
+      "estimated": true,
+      "startMs": 24721,
+      "endMs": 24844,
+      "startFrame": 742,
+      "endFrame": 745
+    },
+    {
+      "text": "度",
+      "word": 80,
+      "estimated": true,
+      "startMs": 24844,
+      "endMs": 24967,
+      "startFrame": 745,
+      "endFrame": 749
+    },
+    {
+      "text": "低",
+      "word": 81,
+      "estimated": false,
+      "startMs": 24978,
+      "endMs": 25120,
+      "startFrame": 749,
+      "endFrame": 754
+    },
+    {
+      "text": "的",
+      "word": 82,
+      "estimated": false,
+      "startMs": 25120,
+      "endMs": 25217,
+      "startFrame": 754,
+      "endFrame": 757
+    },
+    {
+      "text": "人",
+      "word": 83,
+      "estimated": false,
+      "startMs": 25217,
+      "endMs": 25500,
+      "startFrame": 757,
+      "endFrame": 765
+    },
+    {
+      "text": "往",
+      "word": 84,
+      "estimated": true,
+      "startMs": 25783,
+      "endMs": 25897,
+      "startFrame": 773,
+      "endFrame": 777
+    },
+    {
+      "text": "往",
+      "word": 84,
+      "estimated": true,
+      "startMs": 25897,
+      "endMs": 26011,
+      "startFrame": 777,
+      "endFrame": 780
+    },
+    {
+      "text": "要",
+      "word": 85,
+      "estimated": false,
+      "startMs": 26022,
+      "endMs": 26152,
+      "startFrame": 781,
+      "endFrame": 785
+    },
+    {
+      "text": "几",
+      "word": 86,
+      "estimated": true,
+      "startMs": 26174,
+      "endMs": 26359,
+      "startFrame": 785,
+      "endFrame": 791
+    },
+    {
+      "text": "十",
+      "word": 86,
+      "estimated": true,
+      "startMs": 26359,
+      "endMs": 26543,
+      "startFrame": 791,
+      "endFrame": 796
+    },
+    {
+      "text": "个",
+      "word": 87,
+      "estimated": false,
+      "startMs": 26543,
+      "endMs": 26761,
+      "startFrame": 796,
+      "endFrame": 803
+    },
+    {
+      "text": "甚",
+      "word": 88,
+      "estimated": true,
+      "startMs": 26967,
+      "endMs": 27114,
+      "startFrame": 809,
+      "endFrame": 813
+    },
+    {
+      "text": "至",
+      "word": 88,
+      "estimated": true,
+      "startMs": 27114,
+      "endMs": 27261,
+      "startFrame": 813,
+      "endFrame": 818
+    },
+    {
+      "text": "上",
+      "word": 89,
+      "estimated": true,
+      "startMs": 27283,
+      "endMs": 27484,
+      "startFrame": 818,
+      "endFrame": 825
+    },
+    {
+      "text": "百",
+      "word": 89,
+      "estimated": true,
+      "startMs": 27484,
+      "endMs": 27685,
+      "startFrame": 825,
+      "endFrame": 831
+    },
+    {
+      "text": "个",
+      "word": 90,
+      "estimated": false,
+      "startMs": 27685,
+      "endMs": 27913,
+      "startFrame": 831,
+      "endFrame": 837
+    },
+    {
+      "text": "有",
+      "word": 91,
+      "estimated": false,
+      "startMs": 28402,
+      "endMs": 28587,
+      "startFrame": 852,
+      "endFrame": 858
+    },
+    {
+      "text": "一",
+      "word": 92,
+      "estimated": true,
+      "startMs": 28587,
+      "endMs": 28658,
+      "startFrame": 858,
+      "endFrame": 860
+    },
+    {
+      "text": "个",
+      "word": 92,
+      "estimated": true,
+      "startMs": 28658,
+      "endMs": 28728,
+      "startFrame": 860,
+      "endFrame": 862
+    },
+    {
+      "text": "例",
+      "word": 93,
+      "estimated": true,
+      "startMs": 28739,
+      "endMs": 28946,
+      "startFrame": 862,
+      "endFrame": 868
+    },
+    {
+      "text": "子",
+      "word": 93,
+      "estimated": true,
+      "startMs": 28946,
+      "endMs": 29152,
+      "startFrame": 868,
+      "endFrame": 875
+    },
+    {
+      "text": "研",
+      "word": 94,
+      "estimated": true,
+      "startMs": 29533,
+      "endMs": 29685,
+      "startFrame": 886,
+      "endFrame": 891
+    },
+    {
+      "text": "究",
+      "word": 94,
+      "estimated": true,
+      "startMs": 29685,
+      "endMs": 29837,
+      "startFrame": 891,
+      "endFrame": 895
+    },
+    {
+      "text": "员",
+      "word": 94,
+      "estimated": true,
+      "startMs": 29837,
+      "endMs": 29989,
+      "startFrame": 895,
+      "endFrame": 900
+    },
+    {
+      "text": "加",
+      "word": 95,
+      "estimated": false,
+      "startMs": 30011,
+      "endMs": 30152,
+      "startFrame": 900,
+      "endFrame": 905
+    },
+    {
+      "text": "回",
+      "word": 96,
+      "estimated": false,
+      "startMs": 30152,
+      "endMs": 30283,
+      "startFrame": 905,
+      "endFrame": 908
+    },
+    {
+      "text": "两",
+      "word": 97,
+      "estimated": true,
+      "startMs": 30304,
+      "endMs": 30446,
+      "startFrame": 909,
+      "endFrame": 913
+    },
+    {
+      "text": "百",
+      "word": 97,
+      "estimated": true,
+      "startMs": 30446,
+      "endMs": 30587,
+      "startFrame": 913,
+      "endFrame": 918
+    },
+    {
+      "text": "个",
+      "word": 98,
+      "estimated": false,
+      "startMs": 30587,
+      "endMs": 30652,
+      "startFrame": 918,
+      "endFrame": 920
+    },
+    {
+      "text": "神",
+      "word": 99,
+      "estimated": true,
+      "startMs": 30663,
+      "endMs": 30841,
+      "startFrame": 920,
+      "endFrame": 925
+    },
+    {
+      "text": "经",
+      "word": 99,
+      "estimated": true,
+      "startMs": 30841,
+      "endMs": 31018,
+      "startFrame": 925,
+      "endFrame": 931
+    },
+    {
+      "text": "元",
+      "word": 99,
+      "estimated": true,
+      "startMs": 31018,
+      "endMs": 31196,
+      "startFrame": 931,
+      "endFrame": 936
+    },
+    {
+      "text": "才",
+      "word": 100,
+      "estimated": false,
+      "startMs": 31467,
+      "endMs": 31641,
+      "startFrame": 944,
+      "endFrame": 949
+    },
+    {
+      "text": "看",
+      "word": 101,
+      "estimated": true,
+      "startMs": 31641,
+      "endMs": 31745,
+      "startFrame": 949,
+      "endFrame": 952
+    },
+    {
+      "text": "到",
+      "word": 101,
+      "estimated": true,
+      "startMs": 31745,
+      "endMs": 31848,
+      "startFrame": 952,
+      "endFrame": 955
+    },
+    {
+      "text": "九",
+      "word": 102,
+      "estimated": true,
+      "startMs": 31870,
+      "endMs": 32011,
+      "startFrame": 956,
+      "endFrame": 960
+    },
+    {
+      "text": "成",
+      "word": 102,
+      "estimated": true,
+      "startMs": 32011,
+      "endMs": 32152,
+      "startFrame": 960,
+      "endFrame": 965
+    },
+    {
+      "text": "三",
+      "word": 102,
+      "estimated": true,
+      "startMs": 32152,
+      "endMs": 32293,
+      "startFrame": 965,
+      "endFrame": 969
+    },
+    {
+      "text": "的",
+      "word": 103,
+      "estimated": false,
+      "startMs": 32293,
+      "endMs": 32348,
+      "startFrame": 969,
+      "endFrame": 970
+    },
+    {
+      "text": "损",
+      "word": 104,
+      "estimated": true,
+      "startMs": 32359,
+      "endMs": 32614,
+      "startFrame": 971,
+      "endFrame": 978
+    },
+    {
+      "text": "失",
+      "word": 104,
+      "estimated": true,
+      "startMs": 32614,
+      "endMs": 32870,
+      "startFrame": 978,
+      "endFrame": 986
+    },
+    {
+      "text": "被",
+      "word": 105,
+      "estimated": false,
+      "startMs": 32967,
+      "endMs": 33098,
+      "startFrame": 989,
+      "endFrame": 993
+    },
+    {
+      "text": "补",
+      "word": 106,
+      "estimated": false,
+      "startMs": 33098,
+      "endMs": 33228,
+      "startFrame": 993,
+      "endFrame": 997
+    },
+    {
+      "text": "了",
+      "word": 107,
+      "estimated": false,
+      "startMs": 33228,
+      "endMs": 33293,
+      "startFrame": 997,
+      "endFrame": 999
+    },
+    {
+      "text": "回",
+      "word": 108,
+      "estimated": true,
+      "startMs": 33304,
+      "endMs": 33462,
+      "startFrame": 999,
+      "endFrame": 1004
+    },
+    {
+      "text": "来",
+      "word": 108,
+      "estimated": true,
+      "startMs": 33462,
+      "endMs": 33620,
+      "startFrame": 1004,
+      "endFrame": 1009
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "count": 10,
+      "beat": 0,
+      "suffix": "",
+      "startFrame": 3,
+      "endFrame": 43
+    },
+    {
+      "start": 10,
+      "count": 10,
+      "beat": 0,
+      "suffix": "？",
+      "startFrame": 54,
+      "endFrame": 105
+    },
+    {
+      "start": 20,
+      "count": 11,
+      "beat": 1,
+      "suffix": "",
+      "startFrame": 119,
+      "endFrame": 170
+    },
+    {
+      "start": 31,
+      "count": 12,
+      "beat": 1,
+      "suffix": "",
+      "startFrame": 179,
+      "endFrame": 230
+    },
+    {
+      "start": 43,
+      "count": 5,
+      "beat": 1,
+      "suffix": "",
+      "startFrame": 245,
+      "endFrame": 273
+    },
+    {
+      "start": 48,
+      "count": 7,
+      "beat": 1,
+      "suffix": "",
+      "startFrame": 280,
+      "endFrame": 313
+    },
+    {
+      "start": 55,
+      "count": 2,
+      "beat": 2,
+      "suffix": "",
+      "startFrame": 328,
+      "endFrame": 342
+    },
+    {
+      "start": 57,
+      "count": 10,
+      "beat": 2,
+      "suffix": "",
+      "startFrame": 352,
+      "endFrame": 396
+    },
+    {
+      "start": 67,
+      "count": 10,
+      "beat": 2,
+      "suffix": "",
+      "startFrame": 400,
+      "endFrame": 444
+    },
+    {
+      "start": 77,
+      "count": 12,
+      "beat": 3,
+      "suffix": "",
+      "startFrame": 459,
+      "endFrame": 519
+    },
+    {
+      "start": 89,
+      "count": 5,
+      "beat": 3,
+      "suffix": "",
+      "startFrame": 526,
+      "endFrame": 552
+    },
+    {
+      "start": 94,
+      "count": 5,
+      "beat": 3,
+      "suffix": "",
+      "startFrame": 557,
+      "endFrame": 580
+    },
+    {
+      "start": 99,
+      "count": 8,
+      "beat": 4,
+      "suffix": "",
+      "startFrame": 594,
+      "endFrame": 630
+    },
+    {
+      "start": 107,
+      "count": 4,
+      "beat": 4,
+      "suffix": "",
+      "startFrame": 637,
+      "endFrame": 655
+    },
+    {
+      "start": 111,
+      "count": 9,
+      "beat": 4,
+      "suffix": "",
+      "startFrame": 666,
+      "endFrame": 706
+    },
+    {
+      "start": 120,
+      "count": 9,
+      "beat": 5,
+      "suffix": "",
+      "startFrame": 721,
+      "endFrame": 765
+    },
+    {
+      "start": 129,
+      "count": 6,
+      "beat": 5,
+      "suffix": "",
+      "startFrame": 773,
+      "endFrame": 803
+    },
+    {
+      "start": 135,
+      "count": 5,
+      "beat": 5,
+      "suffix": "",
+      "startFrame": 809,
+      "endFrame": 837
+    },
+    {
+      "start": 140,
+      "count": 5,
+      "beat": 6,
+      "suffix": "",
+      "startFrame": 852,
+      "endFrame": 875
+    },
+    {
+      "start": 145,
+      "count": 11,
+      "beat": 6,
+      "suffix": "",
+      "startFrame": 886,
+      "endFrame": 936
+    },
+    {
+      "start": 156,
+      "count": 10,
+      "beat": 6,
+      "suffix": "",
+      "startFrame": 944,
+      "endFrame": 993
+    },
+    {
+      "start": 166,
+      "count": 4,
+      "beat": 6,
+      "suffix": "",
+      "startFrame": 993,
+      "endFrame": 1009
+    }
+  ],
+  "scriptSha256": "d9843e5610d51fe104c66595fadb59d3c80b47760cc7500a6b8664b34a2b0c00",
+  "audioSha256": "53ac3174a1bb0b4eb9aa5b04ed0499e50055050e449df6b0a756c8d517e4b5f2"
+}

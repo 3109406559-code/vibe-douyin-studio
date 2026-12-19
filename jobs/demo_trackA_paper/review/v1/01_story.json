@@ -1,0 +1,79 @@
+{
+  "theme": "editorialPaper",
+  "brand": "Anthropic",
+  "issue": "A / 001",
+  "series": "热点快拆",
+  "source": "anthropics / rattle · 2026.12",
+  "links": [
+    "https://github.com/anthropics/rattle",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "https://eu.36kr.com/en/p/4118543804600585"
+  ],
+  "beats": [
+    {
+      "type": "KineticHook",
+      "label": "形式化验证",
+      "lead": "数学证明过",
+      "keyword": "就零错误？",
+      "note": "Rattle  /  一门新语言的第一天"
+    },
+    {
+      "type": "ClippingZoom",
+      "label": "文档原文",
+      "source": "github.com / anthropics / rattle",
+      "headline": "Rattle",
+      "quote": "Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes",
+      "mark": "end-to-end verification",
+      "verdict": "一路验证到机器码"
+    },
+    {
+      "type": "SplitVersus",
+      "label": "解析器实测报告",
+      "title": "只换一个字符",
+      "old": "'a'  =>  …",
+      "next": "1    =>  …",
+      "oldLabel": "字符被拒绝",
+      "newLabel": "数字能通过"
+    },
+    {
+      "type": "MetricRace",
+      "label": "开源次日",
+      "title": "解析器误拒了几次？",
+      "unit": "处",
+      "rows": [
+        {
+          "name": "社区报告的语法问题",
+          "value": 3
+        }
+      ],
+      "max": 3,
+      "threshold": 3,
+      "note": "模式匹配  /  接口约束  /  返回类型"
+    },
+    {
+      "type": "CodeDiffSurgery",
+      "label": "最小对照",
+      "title": "多加一项，反倒过了",
+      "file": "rattle  /  trait.rt",
+      "lines": [
+        {
+          "op": "-",
+          "code": "trait Shown: spec {}"
+        },
+        {
+          "op": "+",
+          "code": "trait Shown: spec + Sized {}"
+        }
+      ],
+      "focus": 1,
+      "note": "同一条声明，只多了一个 Sized"
+    },
+    {
+      "type": "KineticHook",
+      "label": "验证的边界",
+      "lead": "程序照做了",
+      "keyword": "规则漏了呢？",
+      "note": "读一份证明，先看它承诺了什么。"
+    }
+  ]
+}

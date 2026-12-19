@@ -1,0 +1,102 @@
+{
+  "theme": "linearDark",
+  "brand": "Anthropic",
+  "issue": "B / 001",
+  "series": "论文精读",
+  "source": "Pearce & Batson  /  2026.12",
+  "links": [
+    "https://transformer-circuits.pub/2026/birthyears/"
+  ],
+  "beats": [
+    {
+      "type": "KineticHook",
+      "label": "机械可解释性",
+      "lead": "记住出生年",
+      "keyword": "要几个神经元",
+      "note": "NEMOTRON 3 ULTRA  /  记忆实验"
+    },
+    {
+      "type": "NodeFlow",
+      "label": "实验设置",
+      "title": "把最后一位藏起来",
+      "mode": "trace",
+      "nodes": [
+        "人名",
+        "出生年",
+        "前三位",
+        "猜末位"
+      ],
+      "readout": "1 9 4 _",
+      "note": "模型能答对的 768,474 个人  ·  年份示意"
+    },
+    {
+      "type": "NodeFlow",
+      "label": "消融实验",
+      "title": "先关掉，再逐个恢复",
+      "mode": "ablate",
+      "nodes": [
+        "第34层",
+        "路由专家",
+        "第42层"
+      ],
+      "readout": "L34 — 42",
+      "note": "保留共享专家，按激活强度逐个加回"
+    },
+    {
+      "type": "MetricRace",
+      "label": "计数条件",
+      "title": "恢复到哪里算够？",
+      "unit": "%",
+      "rows": [
+        {
+          "name": "对数几率损失恢复量",
+          "value": 80
+        }
+      ],
+      "max": 100,
+      "threshold": 80,
+      "note": "达到这条线，就数加回的神经元"
+    },
+    {
+      "type": "NodeFlow",
+      "label": "高知名度组",
+      "title": "约一半只需恢复",
+      "mode": "single",
+      "nodes": [
+        "关掉",
+        "加回一个",
+        "达到阈值"
+      ],
+      "readout": "1 个",
+      "note": "最高知名度组  ·  至少 100 个维基页面"
+    },
+    {
+      "type": "NodeFlow",
+      "label": "低知名度组",
+      "title": "更多人靠群体协作",
+      "mode": "cloud",
+      "nodes": [
+        "微弱信号",
+        "叠加",
+        "年份浮现"
+      ],
+      "readout": "几十到上百个",
+      "note": "低知名度组  ·  只有 1 到 4 个维基页面"
+    },
+    {
+      "type": "MetricRace",
+      "label": "论文图 5",
+      "title": "加回 200 个神经元",
+      "unit": "%",
+      "rows": [
+        {
+          "name": "对数几率损失恢复量",
+          "value": 93
+        }
+      ],
+      "max": 100,
+      "threshold": 80,
+      "note": "个案  /  Giorgos Skrekis"
+    }
+  ]
+}
